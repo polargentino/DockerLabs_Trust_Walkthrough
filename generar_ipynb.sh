@@ -1,7 +1,7 @@
 #!/bin/bash
 # ============================================================
 # Generador de notebook de aprendizaje: DockerLabs - Trust
-# Autor: guía paso a paso
+# Autor: guía paso a paso por Pablo M MOnsalvo && DeepSeek gratis
 # Uso: ./generar_ipynb.sh
 # ============================================================
 
